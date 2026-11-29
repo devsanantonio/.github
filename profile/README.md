@@ -50,6 +50,7 @@ Who they are, and how to walk in: [devsa.community/buildingtogether](https://www
 guest@devsa ~ % ls this-week/
 
   Tue, Dec 1   6:00 PM   Geeks&&Drinks
+  Sat, Dec 5   7:00 PM   December Meetup
 ```
 
 Updated daily from the [community calendar](https://www.devsa.community/events), the next seven days in Central time. [Build on the same feed.](https://github.com/devsanantonio/community-calendar-api)
