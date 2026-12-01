@@ -50,6 +50,7 @@ Who they are, and how to walk in: [devsa.community/buildingtogether](https://www
 guest@devsa ~ % ls this-week/
 
   Tue, Dec 1   6:00 PM   Geeks&&Drinks
+  Wed, Dec 2   6:00 PM   Agentic Nights: What Are You Building?
   Sat, Dec 5   7:00 PM   December Meetup
 ```
 
