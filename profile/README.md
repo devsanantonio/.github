@@ -51,6 +51,7 @@ guest@devsa ~ % ls this-week/
 
   Sat, Dec 5   7:00 PM   December Meetup
   Wed, Dec 9   6:00 PM   Confidential Computing Leveraging Bootable Containers || General Meeting
+  Thu, Dec 10  6:30 PM   Datanauts Holiday Bash 2026
 ```
 
 Updated daily from the [community calendar](https://www.devsa.community/events), the next seven days in Central time. [Build on the same feed.](https://github.com/devsanantonio/community-calendar-api)
