@@ -54,6 +54,7 @@ guest@devsa ~ % ls this-week/
   Thu, Dec 10  6:30 PM   Datanauts Holiday Bash 2026
   Fri, Dec 11 11:00 AM   Secrets and Secrets Management Strategies
   Fri, Dec 11  6:00 PM   PlebLab San Antonio Launch Party : Come build with Us
+  Sun, Dec 13  7:00 PM   Monthly Meetup
 ```
 
 Updated daily from the [community calendar](https://www.devsa.community/events), the next seven days in Central time. [Build on the same feed.](https://github.com/devsanantonio/community-calendar-api)
