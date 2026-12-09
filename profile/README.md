@@ -49,7 +49,6 @@ Who they are, and how to walk in: [devsa.community/buildingtogether](https://www
 ```
 guest@devsa ~ % ls this-week/
 
-  Tue, Dec 8   7:00 PM    Social Hour
   Wed, Dec 9   6:00 PM   Confidential Computing Leveraging Bootable Containers || General Meeting
   Thu, Dec 10  6:30 PM   Datanauts Holiday Bash 2026
   Fri, Dec 11 11:00 AM   Secrets and Secrets Management Strategies
