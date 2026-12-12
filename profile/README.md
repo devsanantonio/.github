@@ -49,9 +49,8 @@ Who they are, and how to walk in: [devsa.community/buildingtogether](https://www
 ```
 guest@devsa ~ % ls this-week/
 
-  Fri, Dec 11 11:00 AM   Secrets and Secrets Management Strategies
-  Fri, Dec 11  6:00 PM   PlebLab San Antonio Launch Party : Come build with Us
   Sun, Dec 13  7:00 PM   Monthly Meetup
+  Fri, Dec 18  6:00 PM   Christmas Build Jam
 ```
 
 Updated daily from the [community calendar](https://www.devsa.community/events), the next seven days in Central time. [Build on the same feed.](https://github.com/devsanantonio/community-calendar-api)
