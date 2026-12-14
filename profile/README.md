@@ -49,7 +49,6 @@ Who they are, and how to walk in: [devsa.community/buildingtogether](https://www
 ```
 guest@devsa ~ % ls this-week/
 
-  Sun, Dec 13  7:00 PM   Monthly Meetup
   Fri, Dec 18  6:00 PM   Christmas Build Jam
 ```
 
