@@ -49,7 +49,7 @@ Who they are, and how to walk in: [devsa.community/buildingtogether](https://www
 ```
 guest@devsa ~ % ls this-week/
 
-  Fri, Dec 18  6:00 PM   Christmas Build Jam
+  Fri, Dec 18  5:15 PM   Ship one last thing before Christmas
 ```
 
 Updated daily from the [community calendar](https://www.devsa.community/events), the next seven days in Central time. [Build on the same feed.](https://github.com/devsanantonio/community-calendar-api)
