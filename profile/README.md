@@ -50,6 +50,7 @@ Who they are, and how to walk in: [devsa.community/buildingtogether](https://www
 guest@devsa ~ % ls this-week/
 
   Tue, Jan 5   6:00 PM   Geeks&&Drinks
+  Wed, Jan 6   6:00 PM   Who Authorizes the Dark Factory
 ```
 
 Updated daily from the [community calendar](https://www.devsa.community/events), the next seven days in Central time. [Build on the same feed.](https://github.com/devsanantonio/community-calendar-api)
