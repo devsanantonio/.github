@@ -50,6 +50,7 @@ Who they are, and how to walk in: [devsa.community/buildingtogether](https://www
 guest@devsa ~ % ls this-week/
 
   Tue, Jan 5   6:00 PM   Geeks&&Drinks
+  Tue, Jan 5   8:00 PM   Your Agents Need Durability
   Wed, Jan 6   6:00 PM   Who Authorizes the Dark Factory
 ```
 
