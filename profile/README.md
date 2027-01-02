@@ -52,6 +52,7 @@ guest@devsa ~ % ls this-week/
   Tue, Jan 5   6:00 PM   Geeks&&Drinks
   Tue, Jan 5   8:00 PM   Your Agents Need Durability
   Wed, Jan 6   6:00 PM   Who Authorizes the Dark Factory
+  Fri, Jan 8   6:00 PM   Byte Night
 ```
 
 Updated daily from the [community calendar](https://www.devsa.community/events), the next seven days in Central time. [Build on the same feed.](https://github.com/devsanantonio/community-calendar-api)
